@@ -1,7 +1,7 @@
 ## Query
 |     | Label         | Value |
 | --- | ------------- | ----- |
-| 0   | cmd_setConfig | 0x02  |
+| 0   | cmd_initUart  | 0x02  |
 | 1   | num_bytes[1]  | 0x00  |
 | 2   | num_bytes[0]  | 0x07  |
 | 3   | mode          | --    |
@@ -15,7 +15,7 @@
 ## Reply
 |     | Label         | Value |
 | --- | ------------- | ----- |
-| 0   | cmd_setConfig | 0x02  |
+| 0   | cmd_initUart  | 0x02  |
 | 1   | num_bytes[1]  | 0x00  |
 | 2   | num_bytes[0]  | 0x02  |
 | 3   | status        | --    |
